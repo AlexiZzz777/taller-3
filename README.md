@@ -12,6 +12,6 @@ Aplicación de consola desarrollada en Java que recrea diferentes minijuegos con
   * `Main`: Maneja la entrada y salida por consola, menús interactivos, lectura de archivos `.txt` y guardado persistente.
   * `Sistema`: Gestiona la lógica del juego, validaciones de rangos, colecciones (`ArrayList` y `LinkedList`), sesiones, cálculo de puntajes y ordenamiento del ranking.
   * `Monstruo` (`Zombi`, `Vampiro`, `Momia`, `HombreLobo`): Jerarquía de clases que modela los monstruos y sus atributos.
-  * `Minijuego` (`CarreraCementerio`, `CazaCalabazas`, `LanzamientoLapidas`, `SobrevivirAmanecer`) y `VisitorMinijuego`: Implementan las fórmulas de potencial mediante el patrón Visitor.
+  * `Minijuego` (`CarreraCementerio`, `CazaCalabazas`, `LanzamientoLapidas`, `SobrevivirAmanecer`) y `VisitorMinijuego`: Implementan el patrón Visitor.
   * `Mordedor`, `Volador`, `Regenerable`, `Furioso`: Interfaces de habilidades especiales.
   * `Jugador` y `RegistroSesion`: Modelos para el historial de partidas y récords históricos.
