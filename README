@@ -1,11 +1,11 @@
-##Taller 03 - Spooky Season
+# Taller 03 - Spooky Season
 
 Aplicación de consola desarrollada en Java que recrea diferentes minijuegos con temática de Halloween, en los que los participantes pueden convertirse en monstruos como zombis, vampiros, momias u hombres lobo, aprovechar sus habilidades especiales y competir para alcanzar el primer lugar en el ranking histórico.
 
-## Integrante
+# Integrante
 * Diego Cortes - 22.376.295-6 - [tu-usuario-github]
 
-## Estructura del Proyecto
+# Estructura del Proyecto
 * **Paquete:** `Taller3` (ubicado dentro de `src/Taller3/`)
 * **Clases principales:**
   * `Main`: Maneja la entrada y salida por consola, menús interactivos, lectura de archivos `.txt` y guardado persistente.
@@ -14,8 +14,3 @@ Aplicación de consola desarrollada en Java que recrea diferentes minijuegos con
   * `Minijuego` (`CarreraCementerio`, `CazaCalabazas`, `LanzamientoLapidas`, `SobrevivirAmanecer`) y `VisitorMinijuego`: Implementan las fórmulas de potencial mediante el patrón Visitor.
   * `Mordedor`, `Volador`, `Regenerable`, `Furioso`: Interfaces de habilidades especiales.
   * `Jugador` y `RegistroSesion`: Modelos para el historial de partidas y récords históricos.
-
-## Instrucciones de Ejecución
-1. Clona el repositorio:
-   ```bash
-   git clone <URL_DEL_REPOSITORIO>
