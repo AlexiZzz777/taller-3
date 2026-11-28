@@ -1,39 +1,17 @@
-# Taller 02 - La fonda del Papu
+# Taller 03 - Spooky Season
 
-## Descripción
-
-Programa en Java que permite llevar un registro de los choripanes y terremotos consumidos por los participantes de una fonda.
-
-## Funciones del programa
-
-- Ver los registros de choripanes y terremotos.
-- Agregar, editar y eliminar consumos.
-- Calcular la cantidad total de choripanes y terremotos.
-- Calcular consumos y calorías por participante.
-- Calcular cuántos días un participante consumió 2 litros o más de terremoto en una misma fecha.
-- Guardar los cambios en `Consumido.txt`.
-
-## Archivos del proyecto
-
-- `Main.java`: contiene los menús, la lectura y escritura de archivos y las métricas.
-- `Consumo.java`: representa un consumo y calcula sus calorías.
-- `Participante.java`: representa a un participante.
-- `Participantes.txt`: almacena los nombres de los participantes.
-- `Consumido.txt`: almacena los consumos registrados.
-
-Las tres clases Java pertenecen al paquete `taller2`.
-
-## Cómo ejecutar el proyecto
-
-### En Eclipse
-
-1. Clonar o descargar el repositorio de GitHub.
-2. Abrir Eclipse y crear un proyecto Java.
-3. Crear el paquete `taller2` dentro de `src`.
-4. Colocar `Main.java`, `Consumo.java` y `Participante.java` dentro de ese paquete.
-5. Colocar `Participantes.txt` y `Consumido.txt` en la carpeta principal del proyecto (directorio de trabajo).
-6. Ejecutar `Main.java` como aplicación Java.
+Aplicación de consola desarrollada en Java que recrea diferentes minijuegos con temática de Halloween, en los que los participantes pueden convertirse en monstruos como zombis, vampiros, momias u hombres lobo, aprovechar sus habilidades especiales y competir para alcanzar el primer lugar en el ranking histórico.
 
 ## Integrantes
-- Diego Cortes - 22.376.295-6 - ICCI
-- Juan Castillo - 22307571-1 - ICCI
+* Diego Cortes - 22.376.295-6 - ICCI
+* Benjamin Araya - 22.250.820-7 - ICCI
+
+## Estructura del Proyecto
+* **Paquete:** `Taller3`
+* **Clases principales:**
+  * `Main`: Maneja la entrada y salida por consola, menús interactivos, lectura de archivos `.txt` y guardado persistente.
+  * `Sistema`: Gestiona la lógica del juego, validaciones de rangos, colecciones (`ArrayList` y `LinkedList`), sesiones, cálculo de puntajes y ordenamiento del ranking.
+  * `Monstruo` (`Zombi`, `Vampiro`, `Momia`, `HombreLobo`): Jerarquía de clases que modela los monstruos y sus atributos.
+  * `Minijuego` (`CarreraCementerio`, `CazaCalabazas`, `LanzamientoLapidas`, `SobrevivirAmanecer`) y `VisitorMinijuego`: Implementan las fórmulas de potencial mediante el patrón Visitor.
+  * `Mordedor`, `Volador`, `Regenerable`, `Furioso`: Interfaces de habilidades especiales.
+  * `Jugador` y `RegistroSesion`: Modelos para el historial de partidas y récords históricos.
