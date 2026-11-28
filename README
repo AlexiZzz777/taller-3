@@ -3,11 +3,12 @@
 Aplicación de consola desarrollada en Java que recrea diferentes minijuegos con temática de Halloween, en los que los participantes pueden convertirse en monstruos como zombis, vampiros, momias u hombres lobo, aprovechar sus habilidades especiales y competir para alcanzar el primer lugar en el ranking histórico.
 
 # Integrante
-* Diego Cortes - 22.376.295-6 - [tu-usuario-github]
+* Diego Cortes - 22.376.295-6 - ICCI
+* Benajmin Araya - 22.250.820-7 -ICCI
 
 # Estructura del Proyecto
-* **Paquete:** `Taller3` (ubicado dentro de `src/Taller3/`)
-* **Clases principales:**
+* Paquete:** `Taller3` 
+* Clases principales:
   * `Main`: Maneja la entrada y salida por consola, menús interactivos, lectura de archivos `.txt` y guardado persistente.
   * `Sistema`: Gestiona la lógica del juego, validaciones de rangos, colecciones (`ArrayList` y `LinkedList`), sesiones, cálculo de puntajes y ordenamiento del ranking.
   * `Monstruo` (`Zombi`, `Vampiro`, `Momia`, `HombreLobo`): Jerarquía de clases que modela los monstruos y sus atributos.
